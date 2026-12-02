@@ -1,30 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="description"
         content="SGAligner: Scene Alignment with 3D Scene Graphs">
   <meta name="keywords" content="SGAligner">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SGAligner 📐 </title>
+  <title>SGAligner</title>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
         rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="icon" href="./static/images/favicon.svg">
+  <link rel="stylesheet" href="./static/css/index.css?v=11">
+  <link rel="icon" type="image/png" sizes="48x48" href="./static/images/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./static/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./static/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./static/images/apple-touch-icon.png">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
+  <!-- Link previews (Slack, X, LinkedIn, ...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SGAligner: 3D Scene Alignment with Scene Graphs (ICCV 2023)">
+  <meta property="og:description" content="Aligning pairs of 3D scene graphs with unknown overlap and changes, for 3D point cloud registration and mosaicking.">
+  <meta property="og:url" content="https://sayands.github.io/sgaligner/">
+  <meta property="og:image" content="https://sayands.github.io/sgaligner/static/images/thumbnail.png">
+  <meta name="twitter:card" content="summary_large_image">
+
 </head>
 
 <!-- Google tag (gtag.js) -->
@@ -45,68 +50,66 @@
         <div class="column has-text-centered">
           <h1 class="title is-1 publication-title">SGAligner 📐
             <p class="title is-3 publication-title"> 3D Scene Alignment with Scene Graphs  </p>
-            <h3 class="title is-4 publication-title">ICCV 2023</h3>
+            <h3 class="title is-4 publication-title venue-highlight">ICCV 2023</h3>
           </h1>
           <div class="is-size-5 publication-authors">
             <span class="author-block">
-              <a href="https://sayands.github.io/">Sayan Deb Sarkar</a><sup>1</sup>,</span>
+              <a href="https://sayands.github.io/">Sayan Deb Sarkar</a><sup>1</sup>
+</span>
             <span class="author-block">
-              <a href="https://miksik.co.uk/">Ondrej Miksik</a><sup>2</sup>,</span>
+              <a href="https://miksik.co.uk/">Ondrej Miksik</a><sup>2</sup>
+</span>
             <span class="author-block">
-              <a href="https://people.inf.ethz.ch/marc.pollefeys/">Marc Pollefeys</a><sup>1,2</sup>,
-            </span>
+              <a href="https://people.inf.ethz.ch/marc.pollefeys/">Marc Pollefeys</a><sup>1,2</sup>
+</span>
             <span class="author-block">
-              <a href="https://www.linkedin.com/in/d%C3%A1niel-bar%C3%A1th-3a489092/">Daniel Barath</a><sup>1</sup>,
-            </span>
+              <a href="https://www.linkedin.com/in/d%C3%A1niel-bar%C3%A1th-3a489092/">Daniel Barath</a><sup>1</sup>
+</span>
             <span class="author-block">
               <a href="https://ir0.github.io/">Iro Armeni</a><sup>1</sup>
             </span>
           </div>
 
           <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup>ETH Zurich,</span>
-            <span class="author-block"><sup>2</sup>Microsoft Mixed Reality & AI Labs</span>
+            <span class="author-block"><sup>1</sup>ETH Zurich</span>
+            <span class="author-block"><sup>2</sup>Microsoft Mixed Reality & AI Lab</span>
+          </div>
+
+          <div class="affiliation-logos">
+            <a href="https://ethz.ch/"><img src="static/images/logos/ethz.png" alt="ETH Zurich"></a>
+            <a href="https://www.microsoft.com/en-us/research/lab/spatial-ai-zurich/"><img src="static/images/logos/microsoft.png" alt="Microsoft"></a>
+          </div>
+
+          <div class="workshop-tag-row">
+            <a class="workshop-tag" href="https://cvaad-workshop.github.io/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>
+              <span><span class="workshop-tag-muted">Also at</span> CVAAD Workshop <span class="workshop-tag-muted">@ ICCV 2023 · Poster Panel</span></span>
+            </a>
           </div>
 
           <span class="link-block">
-            <a href="https://arxiv.org/abs/2304.14880" class="external-link button is-normal is-rounded is-dark">
+            <a href="https://arxiv.org/abs/2304.14880" class="external-link button is-normal is-rounded is-dark link-primary">
               <span class="icon">
-                <i class="fas fa-file-pdf"></i>
+                <i class="ai ai-arxiv"></i>
               </span>
-              <span>Paper</span>
+              <span>arXiv</span>
             </a>
           </span>
 
           <span class="link-block">
             <a href="https://github.com/sayands/sgaligner" class="external-link button is-normal is-rounded is-dark">
               <span class="icon">
-                <i class="fab fa-github"></i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
               </span>
               <span>Code</span>
             </a>
           </span>
-          <span class="link-block">
-            <a href="https://github.com/sayands/sgaligner/#dataset-generation-hammer" class="external-link button is-normal is-rounded is-dark">
-              <span class="icon">
-                <i class="fas fa-database"></i>
-              </span>
-              <span>Dataset</span>
-            </a>
-          </span>
 
-          <span class="link-block">
-            <a href="https://github.com/sayands/sgaligner/#benchmark-chart_with_upwards_trend" class="external-link button is-normal is-rounded is-dark">
-              <span class="icon">
-                <i class="fas fa-chart-bar"></i>
-              </span>
-              <span>Benchmark</span>
-            </a>
-          </span>
 
           <span class="link-block">
             <a href="https://youtu.be/WvJMpjNJCcc" class="external-link button is-normal is-rounded is-dark">
               <span class="icon">
-                <i class="fab fa-youtube"></i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 15 12 10 15 10 9"/></svg>
               </span>
               <span>Video</span>
             </a>
@@ -118,9 +121,18 @@
               class="external-link button is-normal is-rounded is-dark"
             >
               <span class="icon">
-                <i class="fas fa-palette"></i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
               </span>
               <span>Poster</span>
+            </a>
+          </span>
+
+          <span class="link-block">
+            <a href="https://singhbino3d.github.io/sgpp/" class="external-link button is-normal is-rounded is-dark">
+              <span class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+              <span>Follow-up: SGAligner++</span>
             </a>
           </span>
 
@@ -145,38 +157,23 @@
 
 <section class="section">
   <div class="container is-max-desktop">
-    <!-- News. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">News 📰</h2>
-        <div class="content has-text-justified">
-          <ul>
-            <li><b>Sep 2023</b>: <a href="https://youtu.be/WvJMpjNJCcc">Video</a> presenting SGAligner released. </li>
-            <li><b>Jul 2023</b>: SGAligner accepted to ICCV '23. </li>
-            <li><b>May 2023</b>: SGAligner preprint released on <a href="https://arxiv.org/abs/2304.14880v1">arXiv</a>.
-            </li>
-            <li><b>Apr 2023</b>: <a href="https://github.com/sayands/sgaligner">Code</a> released.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
   <div class="container is-max-desktop">
     <!-- Abstract. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
             Building 3D scene graphs has recently emerged as a topic in scene representation for several embodied AI applications to represent 
             the world in a structured and rich manner. With their increased use in solving downstream tasks 
             (eg, navigation and room rearrangement), can we leverage and recycle them for creating 3D maps of environments, 
-            a pivotal step in agent operation? We focus on the fundamental problem of aligning pairs of 3D scene graphs whose 
-            overlap can range from zero to partial and can contain arbitrary changes.
+            a pivotal step in agent operation? We focus on the fundamental problem of <span class="key-claim">aligning pairs of 3D scene graphs whose 
+            overlap can range from zero to partial and can contain arbitrary changes</span>.
           </p>
           <p>
             We propose <strong>SGAligner</strong>, the <strong>first</strong> method for aligning pairs of 3D scene 
-            graphs that is robust to in-the-wild scenarios (ie, unknown overlap -- if any -- and changes in the environment). 
-            We get inspired by multi-modality knowledge graphs and use contrastive learning to learn a joint, multi-modal embedding space. 
+            graphs that is <span class="key-claim">robust to in-the-wild scenarios</span> (ie, unknown overlap -- if any -- and changes in the environment). 
+            We get inspired by multi-modality knowledge graphs and use contrastive learning to learn a <span class="key-claim">joint, multi-modal embedding space</span>. 
             We evaluate on the 3RScan dataset and further showcase that our method can be used for estimating the transformation between pairs of 3D scenes. 
             Since benchmarks for these tasks are missing, we create them on this dataset. 
             The code, benchmark, and trained models are available on the project website.
@@ -187,9 +184,9 @@
     <!--/ Abstract. -->
 
     <!-- Paper video. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Video 🎬</h2>
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Video</h2>
         <div class="publication-video">
           <iframe width="560" height="315" src="https://www.youtube.com/embed/WvJMpjNJCcc" title="YouTube video player" frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -201,9 +198,9 @@
   <!-- Architecture Overview -->
   <div class="columns is-centered">
     <div class="column is-full-width">
-      <h2 class="title is-3"> <strong>Architecture</strong> Overview</h2>
+      <h2 class="title is-3">Architecture Overview</h2>
       <div class="content has-text-centered">
-        <img src="static/videos/sgaligner_architecture.gif" style="max-width:100%" />
+        <img src="static/videos/sgaligner_architecture.gif" style="max-width:100%" loading="lazy" alt="" />
         
       </div>
     </div>
@@ -213,9 +210,9 @@
   <div class="columns is-centered">
     <div class="column is-full-width">
       <h2 class="title is-3">Visual Outputs of Downstream Applications</h2>
-      <div class="content has-text-centered">
-        <img src="static/videos/sgaligner_registration.gif" style="max-width:100%" />
-        <img src="static/videos/sgaligner_mosaicking.gif" style="max-width:100%" />
+      <div class="gif-pair">
+        <img src="static/videos/sgaligner_registration.gif" loading="lazy" alt="3D point cloud registration with SGAligner" />
+        <img src="static/videos/sgaligner_mosaicking.gif" loading="lazy" alt="3D point cloud mosaicking with SGAligner" />
       </div>
     </div>
   </div>
@@ -224,14 +221,29 @@
   <div class="columns is-centered has-text-centered">
     <div class="column is-full-width">
       <h2 class="title is-3">Conference Poster</h2>
-      <a href="static/assets/conference_poster.pdf"><img src="static/assets/conference_poster_preview.jpg" /></a>
+      <a href="static/assets/conference_poster.pdf"><img src="static/assets/conference_poster_preview.jpg" loading="lazy" alt="SGAligner ICCV 2023 poster" /></a>
     </div>
   </div>
+
+  <!-- Follow-up work -->
+  <section class="section" id="follow-up">
+    <div class="container is-max-desktop content">
+      <h2 class="title">Follow-up Work</h2>
+      <p>
+        <a href="https://singhbino3d.github.io/sgpp/"><strong>SGAligner++: Cross-Modal Language-Aided 3D Scene Graph Alignment</strong></a><br>
+        <a href="https://singhbino3d.github.io/">Binod Singh</a>, <a href="https://sayands.github.io/">Sayan Deb Sarkar</a>, <a href="https://ir0.github.io/">Iro Armeni</a><br>
+        Extends SGAligner across modalities, using open-vocabulary language cues and a learned joint embedding to align
+        3D scene graphs under low overlap and sensor noise.
+        <a href="https://singhbino3d.github.io/sgpp/">Project page</a> |
+        <a href="https://arxiv.org/abs/2509.20401">arXiv</a>
+      </p>
+    </div>
+  </section>
 
   <!-- References -->
   <section class="section" id="references">
     <div class="container is-max-desktop content">
-      <h2 class="title">References 📚</h2>
+      <h2 class="title">References</h2>
       [1] Wald et. al, <strong>RIO: 3D Object Instance Re-Localization in Changing Indoor Environments</strong>, <em>ICCV 
         2019 </em> <br>
       [2] Wald et. al, <strong>Learning 3D Semantic Scene Graphs from 3D Indoor Reconstructions</strong>,
@@ -241,39 +253,32 @@
   </section>
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX 🙏</h2>
-      <pre><code>
-        @inproceedings{Sarkar_2023_ICCV,
-          author    = {Sarkar, Sayan Deb and Miksik, Ondrej and Pollefeys, Marc and Barath, Daniel and Armeni, Iro},
-          title     = {SGAligner: 3D Scene Alignment with Scene Graphs},
-          booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
-          month     = {October},
-          year      = {2023},
-          pages     = {21927-21937}
-      }
-      </code></pre>
+      <h2 class="title">BibTeX</h2>
+      <div class="bibtex-block">
+        <button class="bibtex-copy" type="button" aria-label="Copy BibTeX to clipboard">Copy</button>
+<pre><code id="bibtex-snippet">@inproceedings{Sarkar_2023_ICCV,
+  author    = {Sarkar, Sayan Deb and Miksik, Ondrej and Pollefeys, Marc and Barath, Daniel and Armeni, Iro},
+  title     = {SGAligner: 3D Scene Alignment with Scene Graphs},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  month     = {October},
+  year      = {2023},
+  pages     = {21927-21937}
+}</code></pre>
+      </div>
     </div>
   </section>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="columns is-centered">
-          <div class="column is-8">
-            <div class="content">
-              <p>
-                This website is licensed under a <a rel="license"
-                  href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
-                  Commons Attribution-ShareAlike 4.0 International License</a>.
-              </p>
-              <p>
-                It borrows the source code of <a href="https://github.com/nerfies/nerfies.github.io">this website</a>.
-                We would like to thank Utkarsh Sinha and Keunhong Park.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
 
+<script>
+  document.querySelectorAll('.bibtex-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = document.getElementById('bibtex-snippet').innerText;
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1500); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done); return; }
+      var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta); done();
+    });
+  });
+</script>
 </body>
 </html>

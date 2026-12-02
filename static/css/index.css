@@ -1,5 +1,5 @@
 body {
-  font-family: 'Noto Sans', sans-serif;
+  font-family: 'Source Serif 4', Charter, Georgia, serif;
 }
 
 
@@ -24,7 +24,7 @@ body {
 }
 
 .teaser {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Serif 4', Charter, Georgia, serif;
 }
 
 
@@ -48,11 +48,11 @@ body {
 }
 
 .publication-title {
-    font-family: 'Google Sans', sans-serif;
+    font-family: 'Source Serif 4', Charter, Georgia, serif;
 }
 
 .publication-authors {
-    font-family: 'Google Sans', sans-serif;
+    font-family: 'Source Serif 4', Charter, Georgia, serif;
 }
 
 .publication-venue {
@@ -155,3 +155,117 @@ body {
 #interpolation-image-wrapper img {
   border-radius: 5px;
 }
+
+
+/* Affiliation logos between the author block and the link buttons */
+.affiliation-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin: 20px 0 28px;
+}
+.affiliation-logos img {
+  height: 50px;
+  width: auto;
+}
+@media (max-width: 480px) {
+  .affiliation-logos { gap: 24px; }
+  .affiliation-logos img { height: 38px; }
+}
+
+/* Link buttons: light pills with a dark primary (arXiv) */
+.link-block { display: inline-block; margin: 4px 3px; }
+.link-block a.external-link.button {
+  background: #fff;
+  color: #363636;
+  border: 1px solid #dbdbdb;
+  box-shadow: 0 1px 2px rgba(10, 10, 10, 0.06);
+  font-weight: 500;
+  padding-left: 1.1em;
+  padding-right: 1.25em;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+.link-block a.external-link.button .icon { color: #6b6b6b; }
+.link-block a.external-link.button:hover {
+  border-color: #9a9a9a;
+  box-shadow: 0 3px 10px rgba(10, 10, 10, 0.10);
+  transform: translateY(-1px);
+}
+.link-block a.external-link.button.link-primary {
+  background: #363636;
+  border-color: #363636;
+  color: #fff;
+}
+.link-block a.external-link.button.link-primary .icon { color: #fff; }
+.link-block a.external-link.button.link-primary:hover { background: #242424; border-color: #242424; }
+
+/* Small secondary venue tag (workshop), as on the CoPE / CrossOver pages */
+.workshop-tag-row { margin: -8px 0 22px; }
+.workshop-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 11px 3px 9px;
+  border: 1px solid #dbdbdb;
+  border-radius: 999px;
+  background: #fff;
+  color: #363636;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: border-color 150ms ease;
+}
+.workshop-tag:hover { color: #363636; border-color: #9a9a9a; }
+.workshop-tag svg { width: 13px; height: 13px; color: #6b6b6b; flex: none; }
+.workshop-tag-muted { color: #6b6b6b; font-weight: 500; }
+
+/* Venue line highlighted */
+.publication-title.venue-highlight { color: #99324b; font-weight: 600; letter-spacing: 0.01em; }
+
+/* Inline SVG icons in the link buttons */
+.link-block .icon svg { width: 1em; height: 1em; }
+
+/* BibTeX block with copy button */
+.bibtex-block { position: relative; }
+.bibtex-block pre { padding: 1.25em 1.5em; overflow-x: auto; white-space: pre; }
+.bibtex-copy {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 12px;
+  border: 1px solid #dbdbdb;
+  border-radius: 999px;
+  background: #fff;
+  color: #4a4a4a;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.bibtex-copy:hover { border-color: #9a9a9a; }
+
+/* Downstream application GIFs side by side */
+.gif-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.gif-pair img { width: 100%; height: auto; display: block; border-radius: 6px; }
+@media (max-width: 768px) {
+  .gif-pair { grid-template-columns: 1fr; }
+}
+
+/* Source Serif 4 throughout (matches sayands.github.io, CoPE, CrossOver) */
+body, button, input, .title, .subtitle, .button { font-family: 'Source Serif 4', Charter, Georgia, serif; }
+.title { font-weight: 600; }
+
+/* Authors and affiliations separated by space instead of commas */
+.publication-authors .author-block { margin: 0 0.55em; }
+
+/* Key claims in the abstract */
+.key-claim { color: #2b5d8b; font-weight: 600; }
+
+/* Section headings left-aligned, consistent with the content below them */
+section.section h2.title { text-align: left; }
+#follow-up, #references, #BibTeX { padding-left: 0; padding-right: 0; }
